@@ -1,0 +1,38 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Software Processes",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Agile Software Development",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Requirements Engineering",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. System Modeling",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Architectural Design",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. Design and Implementation",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Software Testing",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Software Evolution",
+    "file": "chapters/ch-09.md"
+  }
+]

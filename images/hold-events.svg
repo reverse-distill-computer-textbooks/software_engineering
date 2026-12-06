@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 205" width="640" height="205" role="img" aria-labelledby="title desc">
+<title id="title">A repeated reservation does not consume another slot</title>
+<desc id="desc">With capacity one, customer A reserves twice, customer B is refused, A releases the slot, and B can reserve.</desc>
+<rect width="640" height="205" fill="#f4f9fd"/>
+<g fill="#e1effb" stroke="#244d70" stroke-width="2">
+<rect x="17" y="64" width="111" height="89" rx="7"/><rect x="140" y="64" width="111" height="89" rx="7"/>
+<rect x="263" y="64" width="111" height="89" rx="7" fill="#fff2db"/><rect x="386" y="64" width="111" height="89" rx="7"/>
+<rect x="509" y="64" width="111" height="89" rx="7"/>
+</g>
+<g fill="#152a40" font-family="system-ui,sans-serif" text-anchor="middle" font-size="15">
+<text x="320" y="32">Capacity = 1 · Observe the response and resulting state at every step</text>
+<text x="72" y="91">A reserves</text><text x="72" y="117">accepted</text><text x="72" y="140">Holds: A</text>
+<text x="195" y="91">A retries</text><text x="195" y="117">already held</text><text x="195" y="140">Holds: A</text>
+<text x="318" y="91">B reserves</text><text x="318" y="117">full</text><text x="318" y="140">Holds: A</text>
+<text x="441" y="91">A releases</text><text x="441" y="117">released</text><text x="441" y="140">Holds: none</text>
+<text x="564" y="91">B retries</text><text x="564" y="117">accepted</text><text x="564" y="140">Holds: B</text>
+<text x="320" y="180">A correct final count alone would miss a wrong intermediate response.</text>
+</g>
+</svg>

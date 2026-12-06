@@ -1,0 +1,127 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "2. Software Processes",
+    "file": "chapters/ch-02.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "3. Agile Software Development",
+    "file": "chapters/ch-03.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "4. Requirements Engineering",
+    "file": "chapters/ch-04.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "5. System Modeling",
+    "file": "chapters/ch-05.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "6. Architectural Design",
+    "file": "chapters/ch-06.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "7. Design and Implementation",
+    "file": "chapters/ch-07.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "8. Software Testing",
+    "file": "chapters/ch-08.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "9. Software Evolution",
+    "file": "chapters/ch-09.md",
+    "part": "I · Software engineering fundamentals"
+  },
+  {
+    "title": "10. Dependable Systems",
+    "file": "chapters/ch-10.md",
+    "part": "II · Dependability and security"
+  },
+  {
+    "title": "11. Reliability Engineering",
+    "file": "chapters/ch-11.md",
+    "part": "II · Dependability and security"
+  },
+  {
+    "title": "12. Safety Engineering",
+    "file": "chapters/ch-12.md",
+    "part": "II · Dependability and security"
+  },
+  {
+    "title": "13. Security Engineering",
+    "file": "chapters/ch-13.md",
+    "part": "II · Dependability and security"
+  },
+  {
+    "title": "14. Resilience Engineering",
+    "file": "chapters/ch-14.md",
+    "part": "II · Dependability and security"
+  },
+  {
+    "title": "15. Software Reuse",
+    "file": "chapters/ch-15.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "16. Component-Based Software Engineering",
+    "file": "chapters/ch-16.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "17. Distributed Software Engineering",
+    "file": "chapters/ch-17.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "Chapter 18: Service-oriented software engineering",
+    "file": "chapters/ch-18.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "Chapter 19: Systems engineering",
+    "file": "chapters/ch-19.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "Chapter 20: Systems of systems",
+    "file": "chapters/ch-20.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "Chapter 21: Real-time software engineering",
+    "file": "chapters/ch-21.md",
+    "part": "III · Advanced engineering"
+  },
+  {
+    "title": "Chapter 22: Project management",
+    "file": "chapters/ch-22.md",
+    "part": "IV · Software management"
+  },
+  {
+    "title": "Chapter 23: Project planning",
+    "file": "chapters/ch-23.md",
+    "part": "IV · Software management"
+  },
+  {
+    "title": "Chapter 24: Quality management",
+    "file": "chapters/ch-24.md",
+    "part": "IV · Software management"
+  },
+  {
+    "title": "Chapter 25: Configuration management",
+    "file": "chapters/ch-25.md",
+    "part": "IV · Software management"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "10. Dependable Systems",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. Reliability Engineering",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Safety Engineering",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. Security Engineering",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. Resilience Engineering",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. Software Reuse",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. Component-Based Software Engineering",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Distributed Software Engineering",
+    "file": "chapters/ch-17.md"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Chapter 18: Service-oriented software engineering",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "Chapter 19: Systems engineering",
+    "file": "chapters/ch-19.md"
+  },
+  {
+    "title": "Chapter 20: Systems of systems",
+    "file": "chapters/ch-20.md"
+  },
+  {
+    "title": "Chapter 21: Real-time software engineering",
+    "file": "chapters/ch-21.md"
+  },
+  {
+    "title": "Chapter 22: Project management",
+    "file": "chapters/ch-22.md"
+  },
+  {
+    "title": "Chapter 23: Project planning",
+    "file": "chapters/ch-23.md"
+  },
+  {
+    "title": "Chapter 24: Quality management",
+    "file": "chapters/ch-24.md"
+  },
+  {
+    "title": "Chapter 25: Configuration management",
+    "file": "chapters/ch-25.md"
+  }
+]
